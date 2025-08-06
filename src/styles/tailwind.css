@@ -1,0 +1,87 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  /* Dark Green and Black Theme for HELP-PERU */
+  --color-border: #1f2937; /* Dark gray border */
+  --color-input: #111827; /* Very dark background for inputs */
+  --color-ring: #059669; /* Emerald green for focus rings */
+  --color-background: #000000; /* Pure black background */
+  --color-foreground: #ffffff; /* White text */
+  
+  /* Primary - Dark Green */
+  --color-primary: #065f46; /* Dark emerald green */
+  --color-primary-foreground: #ffffff; /* White text on primary */
+  
+  /* Secondary - Medium Green */
+  --color-secondary: #047857; /* Medium emerald green */
+  --color-secondary-foreground: #ffffff; /* White text on secondary */
+  
+  /* Destructive - Dark Red for errors */
+  --color-destructive: #7f1d1d; /* Dark red */
+  --color-destructive-foreground: #ffffff; /* White text */
+  
+  /* Muted - Dark grays */
+  --color-muted: #1f2937; /* Dark gray muted */
+  --color-muted-foreground: #9ca3af; /* Light gray text */
+  
+  /* Accent - Bright Green */
+  --color-accent: #10b981; /* Bright emerald green */
+  --color-accent-foreground: #000000; /* Black text on accent */
+  
+  /* Popover - Dark backgrounds */
+  --color-popover: #111827; /* Very dark background */
+  --color-popover-foreground: #ffffff; /* White text */
+  
+  /* Card - Dark card backgrounds */
+  --color-card: #1f2937; /* Dark gray card */
+  --color-card-foreground: #ffffff; /* White text */
+  
+  /* Success - Green variants */
+  --color-success: #059669; /* Emerald green success */
+  --color-success-foreground: #ffffff; /* White text */
+  
+  /* Warning - Dark yellow/amber */
+  --color-warning: #d97706; /* Dark amber warning */
+  --color-warning-foreground: #000000; /* Black text */
+  
+  /* Error - Dark red */
+  --color-error: #7f1d1d; /* Dark red error */
+  --color-error-foreground: #ffffff; /* White text */
+}
+
+/* Additional dark theme utilities */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+}
+
+.bg-gradient-accent {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.text-gradient-green {
+  background: linear-gradient(135deg, #10b981 0%, #065f46 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #065f46;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #047857;
+}
